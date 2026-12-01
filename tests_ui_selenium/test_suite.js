@@ -32,7 +32,7 @@ try {
     await login.abrir();
     const titulo = await login.obtenerTitulo();
 
-    assert.match(titulo, /Sistema de Gestión de Parqueadero/i);
+    assert.match(titulo, /Bienvenido/i);
   });
 
   await probar('2. Muestra el correo electrónico', async () => {

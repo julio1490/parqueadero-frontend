@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { AuthContext } from './authContext';
+import { AuthContext } from './auth-context';
 
 export function AuthProvider({ children }) {
   const [token, setToken] = useState(() => {
@@ -56,3 +56,5 @@ export function AuthProvider({ children }) {
     </AuthContext.Provider>
   );
 }
+
+export default AuthProvider;
