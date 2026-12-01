@@ -1,0 +1,17 @@
+ARCHIVOS PARA EL SPRINT 4 - parqueadero-frontend
+Copia estas carpetas y archivos DENTRO de la raiz del proyecto parqueadero-frontend
+(acepta "Reemplazar" cuando Windows pregunte). Despues sigue el PASO 2 de la guia Word.
+
+Archivos nuevos:
+  src/pages/Login.test.jsx
+  src/pages/Dashboard.test.jsx
+  src/App.test.jsx
+  src/store/AuthContext.test.jsx
+  src/styleMock.cjs
+Archivos que REEMPLAZAN a los existentes:
+  src/setupTests.js
+  jest.config.cjs
+  tests_ui_selenium/test_suite.js   (la prueba 1 ahora busca el titulo "Bienvenido")
+  .github/workflows/frontend-ci.yml (OPCIONAL - es el archivo de Ana; ahora tambien corre las pruebas y escucha develop/prod)
+
+Ademas debes cambiar la seccion "scripts" de package.json (la guia Word lo explica paso a paso).
