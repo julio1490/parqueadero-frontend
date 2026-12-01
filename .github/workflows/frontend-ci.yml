@@ -1,14 +1,16 @@
-name: Sprint 3 - Frontend CI
+name: Frontend CI
 
 on:
   push:
     branches:
-      - main
+      - develop
+      - prod
       - "feature/**"
 
   pull_request:
     branches:
-      - main
+      - develop
+      - prod
 
 jobs:
   frontend:
@@ -30,6 +32,9 @@ jobs:
 
       - name: Verificar codigo con ESLint
         run: npm run lint
+
+      - name: Pruebas unitarias con Jest
+        run: npm test
 
       - name: Compilar frontend
         run: npm run build
